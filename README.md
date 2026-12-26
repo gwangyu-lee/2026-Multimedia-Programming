@@ -1,5 +1,9 @@
 # 2026-Multimedia-Programming
 
+Spring 2026\
+MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
+Lecturer: Gwangyu Lee
+
 ## GrandMA3
 [GrandMA3 onPC](https://www.malighting.com/downloads/products/grandma3/)    
 [Maverick Force 1 Spot](https://chauvetprofessional.com/product/maverick-force-1-spot/#specs)
