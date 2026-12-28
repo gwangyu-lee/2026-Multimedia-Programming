@@ -1,7 +1,7 @@
 # 2026-Multimedia-Programming
 
 Spring 2026\
-MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
+MARTE Lab. Department of Multimedia, Dongguk University, Seoul\
 Lecturer: Gwangyu Lee
 
 ## GrandMA3
